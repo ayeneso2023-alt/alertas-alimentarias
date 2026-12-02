@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion_iso": "2026-12-01T06:55:08.895057",
-  "ultima_actualizacion_fecha": "01/12/2026",
-  "ultima_actualizacion_hora": "06:55:08",
-  "ultima_actualizacion_formateada": "Martes, 1 de diciembre de 2026 a las 06:55:08",
-  "dia_semana": "Martes",
-  "total_alertas": 3473,
-  "alerta_mas_reciente": "2026-11-27",
-  "id_mas_reciente": "EU-RASFF-2026-10613",
-  "producto_mas_reciente": "Detectie Salmonella spp - PULPE PUI INFERIOARE"
+  "ultima_actualizacion_iso": "2026-12-02T05:50:08.674372",
+  "ultima_actualizacion_fecha": "02/12/2026",
+  "ultima_actualizacion_hora": "05:50:08",
+  "ultima_actualizacion_formateada": "Miércoles, 2 de diciembre de 2026 a las 05:50:08",
+  "dia_semana": "Miércoles",
+  "total_alertas": 3492,
+  "alerta_mas_reciente": "2026-12-01",
+  "id_mas_reciente": "UK-FSA-FSA-PRIN-56-2026",
+  "producto_mas_reciente": "ASDA recalls various Exceptional by ASDA frozen products because of inadequate cooking instructions"
 }

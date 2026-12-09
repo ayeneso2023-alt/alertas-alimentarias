@@ -887,6 +887,30 @@ window.INITIAL_ALERTS_DATA = [
     "fuente_url": "https://webgate.ec.europa.eu/rasff-window/screen/search"
   },
   {
+    "id": "EU-RASFF-2026-10873",
+    "id_original": "2026.10873",
+    "fecha_notificacion": "2026-12-04",
+    "mes_ano": "2026-12",
+    "fuente_origen": "EU_RASFF",
+    "pais_notificador": "Croacia",
+    "pais_origen": "Republic of North Macedonia",
+    "empresa_responsable": "Operadores comerciales de la red UE",
+    "producto": "Cyazofamid  in fresh cabbage from Republic of North Macedonia",
+    "marca": "No especificada / Marca comunitaria",
+    "categoria_alimento": "Frutas, Hortalizas y Verduras",
+    "tipo_alerta": "Químico",
+    "subtipo_peligro": "Cyazofamid  in fresh cabbage from Republic of North Macedonia",
+    "tipo_fraude": "No Aplica",
+    "gravedad": "Media",
+    "estado_accion": "Activa / En curso",
+    "descripcion": "Notificación oficial RASFF (2026.10873): Cyazofamid  in fresh cabbage from Republic of North Macedonia",
+    "lotes_afectados": "Lote notificado en alerta europea 2026.10873",
+    "distribucion_geografica": "Unión Europea (Notificado por Croacia; Origen: Republic of North Macedonia)",
+    "cantidad_afectada": "Notificado a través del sistema de alerta rápida europeo (RASFF)",
+    "decision_rasff": "no risk",
+    "fuente_url": "https://webgate.ec.europa.eu/rasff-window/screen/search"
+  },
+  {
     "id": "EU-RASFF-2026-10871",
     "id_original": "2026.10871",
     "fecha_notificacion": "2026-12-04",
@@ -86795,12 +86819,12 @@ window.INITIAL_ALERTS_DATA = [
   }
 ];
 window.DASHBOARD_METADATA = {
-  "ultima_actualizacion_iso": "2026-12-08T18:28:47.984662",
-  "ultima_actualizacion_fecha": "08/12/2026",
-  "ultima_actualizacion_hora": "18:28:47",
-  "ultima_actualizacion_formateada": "Martes, 8 de diciembre de 2026 a las 18:28:47",
-  "dia_semana": "Martes",
-  "total_alertas": 3634,
+  "ultima_actualizacion_iso": "2026-12-09T04:48:40.286076",
+  "ultima_actualizacion_fecha": "09/12/2026",
+  "ultima_actualizacion_hora": "04:48:40",
+  "ultima_actualizacion_formateada": "Miércoles, 9 de diciembre de 2026 a las 04:48:40",
+  "dia_semana": "Miércoles",
+  "total_alertas": 3635,
   "alerta_mas_reciente": "2026-12-08",
   "id_mas_reciente": "UK-FSA-FSA-AA-57-2026",
   "producto_mas_reciente": "Cloudwater Brew Co recalls various alcohol-free drinks because of undeclared wheat (gluten)"

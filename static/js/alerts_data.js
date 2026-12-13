@@ -69766,6 +69766,29 @@ window.INITIAL_ALERTS_DATA = [
     "fuente_url": "https://www.aesan.gob.es/alertas/2026_52_Ampliacion_1"
   },
   {
+    "id": "ES-AESAN-ES2026_358",
+    "id_original": "ES2026/358",
+    "fecha_notificacion": "2026-06-26",
+    "mes_ano": "2026-06",
+    "fuente_origen": "ES_AESAN",
+    "pais_notificador": "España",
+    "pais_origen": "España",
+    "empresa_responsable": "Varios",
+    "producto": "Ampliación de información en la advertencia para personas con alergia o intolerancia a los componentes de la leche: Pres",
+    "marca": "Varios",
+    "categoria_alimento": "Lácteos y Derivados",
+    "tipo_alerta": "Alérgeno",
+    "subtipo_peligro": "Ampliación de información en la advertencia para personas con alergia o intolerancia a los comp...",
+    "tipo_fraude": "No Aplica",
+    "gravedad": "Media",
+    "estado_accion": "Activa / En curso",
+    "descripcion": "Ampliación de información en la advertencia para personas con alergia o intolerancia a los componentes de la leche: Presencia de leche en crema de cacao con avellana ecológica procedente de Italia (Ref. ES2026/358)",
+    "lotes_afectados": "Consulte lote en ficha oficial",
+    "distribucion_geografica": "España (notificado a través del SCIRI a todas las CCAA)",
+    "cantidad_afectada": "Retirada cautelar de canales de comercialización",
+    "fuente_url": "https://www.aesan.gob.es/alertas/2026_49_Ampliacion_1"
+  },
+  {
     "id": "EU-RASFF-2026-5645",
     "id_original": "2026.5645",
     "fecha_notificacion": "2026-06-25",
@@ -73786,29 +73809,6 @@ window.INITIAL_ALERTS_DATA = [
     "cantidad_afectada": "Notificado a través del sistema de alerta rápida europeo (RASFF)",
     "decision_rasff": "potentially serious",
     "fuente_url": "https://webgate.ec.europa.eu/rasff-window/screen/search"
-  },
-  {
-    "id": "ES-AESAN-ES2026_358",
-    "id_original": "ES2026/358",
-    "fecha_notificacion": "2026-06-17",
-    "mes_ano": "2026-06",
-    "fuente_origen": "ES_AESAN",
-    "pais_notificador": "España",
-    "pais_origen": "España",
-    "empresa_responsable": "Varios",
-    "producto": "Bio crema de cacao con avellana",
-    "marca": "Varios",
-    "categoria_alimento": "Lácteos y Derivados",
-    "tipo_alerta": "Alérgeno",
-    "subtipo_peligro": "Advertencia para personas con alergia o intolerancia a los componentes de la leche: Presencia d...",
-    "tipo_fraude": "No Aplica",
-    "gravedad": "Media",
-    "estado_accion": "Activa / En curso",
-    "descripcion": "Advertencia para personas con alergia o intolerancia a los componentes de la leche: Presencia de leche en crema de cacao con avellana ecológica procedente de Italia (Ref. ES2026/358)",
-    "lotes_afectados": "L3165",
-    "distribucion_geografica": "España (notificado a través del SCIRI a todas las CCAA)",
-    "cantidad_afectada": "Retirada cautelar de canales de comercialización",
-    "fuente_url": "https://www.aesan.gob.es/alertas/2026_49"
   },
   {
     "id": "EU-RASFF-2026-5322",
@@ -88592,10 +88592,10 @@ window.INITIAL_ALERTS_DATA = [
   }
 ];
 window.DASHBOARD_METADATA = {
-  "ultima_actualizacion_iso": "2026-12-13T06:27:59.476678",
+  "ultima_actualizacion_iso": "2026-12-13T23:50:19.104599",
   "ultima_actualizacion_fecha": "13/12/2026",
-  "ultima_actualizacion_hora": "06:27:59",
-  "ultima_actualizacion_formateada": "Domingo, 13 de diciembre de 2026 a las 06:27:59",
+  "ultima_actualizacion_hora": "23:50:19",
+  "ultima_actualizacion_formateada": "Domingo, 13 de diciembre de 2026 a las 23:50:19",
   "dia_semana": "Domingo",
   "total_alertas": 3709,
   "alerta_mas_reciente": "2026-12-11",

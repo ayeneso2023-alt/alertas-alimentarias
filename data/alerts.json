@@ -1,5 +1,28 @@
 [
   {
+    "id": "UK-FSA-FSA-AA-56-2026-update-1",
+    "id_original": "FSA-AA-56-2026-update-1",
+    "fecha_notificacion": "2026-12-18",
+    "mes_ano": "2026-12",
+    "fuente_origen": "UK_FSA",
+    "pais_notificador": "Reino Unido",
+    "pais_origen": "Reino Unido",
+    "empresa_responsable": "Update 1 - Pladis",
+    "producto": "Update 1 - Pladis recalls various snack products because of undeclared milk",
+    "marca": "Update 1 - Pladis",
+    "categoria_alimento": "Lácteos y Derivados",
+    "tipo_alerta": "Alérgeno",
+    "subtipo_peligro": " \nAllergens: Milk \nThese products contain milk making them a possible health risk for anyo...",
+    "tipo_fraude": "No Aplica",
+    "gravedad": "Media",
+    "estado_accion": "Activa / En curso",
+    "descripcion": " \nAllergens: Milk \nThese products contain milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents.      ",
+    "lotes_afectados": "Consulte boletín de aviso de cliente de FSA",
+    "distribucion_geografica": "Reino Unido",
+    "cantidad_afectada": "Distribución minorista",
+    "fuente_url": "https://data.food.gov.uk/food-alerts/id/FSA-AA-56-2026-update-1"
+  },
+  {
     "id": "EU-RASFF-2026-11248",
     "id_original": "2026.11248",
     "fecha_notificacion": "2026-12-17",

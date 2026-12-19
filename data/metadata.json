@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion_iso": "2026-12-19T12:10:51.046431",
+  "ultima_actualizacion_iso": "2026-12-19T17:07:41.420098",
   "ultima_actualizacion_fecha": "19/12/2026",
-  "ultima_actualizacion_hora": "12:10:51",
-  "ultima_actualizacion_formateada": "Sábado, 19 de diciembre de 2026 a las 12:10:51",
+  "ultima_actualizacion_hora": "17:07:41",
+  "ultima_actualizacion_formateada": "Sábado, 19 de diciembre de 2026 a las 17:07:41",
   "dia_semana": "Sábado",
-  "total_alertas": 3830,
+  "total_alertas": 3848,
   "alerta_mas_reciente": "2026-12-18",
-  "id_mas_reciente": "EU-RASFF-2026-11311",
-  "producto_mas_reciente": "salmonella spp. in dried thyme leaves from Egypt"
+  "id_mas_reciente": "EU-RASFF-2026-11346",
+  "producto_mas_reciente": "Salmonella infantis in chilled skinless chicken thighs from Poland"
 }

@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion_iso": "2026-12-21T15:25:31.603290",
+  "ultima_actualizacion_iso": "2026-12-21T23:03:34.498480",
   "ultima_actualizacion_fecha": "21/12/2026",
-  "ultima_actualizacion_hora": "15:25:31",
-  "ultima_actualizacion_formateada": "Lunes, 21 de diciembre de 2026 a las 15:25:31",
+  "ultima_actualizacion_hora": "23:03:34",
+  "ultima_actualizacion_formateada": "Lunes, 21 de diciembre de 2026 a las 23:03:34",
   "dia_semana": "Lunes",
-  "total_alertas": 3848,
-  "alerta_mas_reciente": "2026-12-18",
-  "id_mas_reciente": "EU-RASFF-2026-11346",
-  "producto_mas_reciente": "Salmonella infantis in chilled skinless chicken thighs from Poland"
+  "total_alertas": 3885,
+  "alerta_mas_reciente": "2026-12-21",
+  "id_mas_reciente": "ES-AESAN-ES2026_756",
+  "producto_mas_reciente": "Cinc pebres gra"
 }

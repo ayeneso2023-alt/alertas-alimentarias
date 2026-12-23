@@ -46,6 +46,30 @@ window.INITIAL_ALERTS_DATA = [
     "fuente_url": "https://data.food.gov.uk/food-alerts/id/FSA-FAFA-04-2026"
   },
   {
+    "id": "EU-RASFF-2026-11424",
+    "id_original": "2026.11424",
+    "fecha_notificacion": "2026-12-21",
+    "mes_ano": "2026-12",
+    "fuente_origen": "EU_RASFF",
+    "pais_notificador": "Austria",
+    "pais_origen": "China",
+    "empresa_responsable": "Operadores comerciales de la red UE",
+    "producto": "Unauthorized novelfood ingredients Gardenia sp.and Scaphium scaphigerum in tea from China, via the Netherlands",
+    "marca": "No especificada / Marca comunitaria",
+    "categoria_alimento": "Alimentos Procesados y Conservas",
+    "tipo_alerta": "Fraude / EMA",
+    "subtipo_peligro": "Unauthorized novelfood ingredients Gardenia sp.and Scaphium scaphigerum in tea from China, via ...",
+    "tipo_fraude": "Falso Etiquetado / Origen",
+    "gravedad": "Riesgo Potencial / Media",
+    "estado_accion": "Activa / En curso",
+    "descripcion": "Notificación oficial RASFF (2026.11424): Unauthorized novelfood ingredients Gardenia sp.and Scaphium scaphigerum in tea from China, via the Netherlands",
+    "lotes_afectados": "Lote notificado en alerta europea 2026.11424",
+    "distribucion_geografica": "Unión Europea (Notificado por Austria; Origen: China)",
+    "cantidad_afectada": "Notificado a través del sistema de alerta rápida europeo (RASFF)",
+    "decision_rasff": "potential risk",
+    "fuente_url": "https://webgate.ec.europa.eu/rasff-window/screen/search"
+  },
+  {
     "id": "EU-RASFF-2026-11422",
     "id_original": "2026.11422",
     "fecha_notificacion": "2026-12-21",
@@ -93459,12 +93483,12 @@ window.INITIAL_ALERTS_DATA = [
   }
 ];
 window.DASHBOARD_METADATA = {
-  "ultima_actualizacion_iso": "2026-12-22T21:30:33.794257",
-  "ultima_actualizacion_fecha": "22/12/2026",
-  "ultima_actualizacion_hora": "21:30:33",
-  "ultima_actualizacion_formateada": "Martes, 22 de diciembre de 2026 a las 21:30:33",
-  "dia_semana": "Martes",
-  "total_alertas": 3914,
+  "ultima_actualizacion_iso": "2026-12-23T02:23:14.684043",
+  "ultima_actualizacion_fecha": "23/12/2026",
+  "ultima_actualizacion_hora": "02:23:14",
+  "ultima_actualizacion_formateada": "Miércoles, 23 de diciembre de 2026 a las 02:23:14",
+  "dia_semana": "Miércoles",
+  "total_alertas": 3915,
   "alerta_mas_reciente": "2026-12-22",
   "id_mas_reciente": "UK-FSA-FSA-AA-63-2026",
   "producto_mas_reciente": "Nestlé recalls Walnut Whip 6 Pack because of undeclared egg"

@@ -95114,10 +95114,10 @@ window.INITIAL_ALERTS_DATA = [
   }
 ];
 window.DASHBOARD_METADATA = {
-  "ultima_actualizacion_iso": "2026-12-24T17:18:43.618740",
+  "ultima_actualizacion_iso": "2026-12-24T22:58:08.154364",
   "ultima_actualizacion_fecha": "24/12/2026",
-  "ultima_actualizacion_hora": "17:18:43",
-  "ultima_actualizacion_formateada": "Jueves, 24 de diciembre de 2026 a las 17:18:43",
+  "ultima_actualizacion_hora": "22:58:08",
+  "ultima_actualizacion_formateada": "Jueves, 24 de diciembre de 2026 a las 22:58:08",
   "dia_semana": "Jueves",
   "total_alertas": 3983,
   "alerta_mas_reciente": "2026-12-23",

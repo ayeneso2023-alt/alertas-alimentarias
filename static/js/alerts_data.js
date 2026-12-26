@@ -47843,29 +47843,6 @@ window.INITIAL_ALERTS_DATA = [
     "fuente_url": "https://webgate.ec.europa.eu/rasff-window/screen/search"
   },
   {
-    "id": "ES-AESAN-ES2026_517",
-    "id_original": "ES2026/517",
-    "fecha_notificacion": "2026-09-11",
-    "mes_ano": "2026-09",
-    "fuente_origen": "ES_AESAN",
-    "pais_notificador": "España",
-    "pais_origen": "España",
-    "empresa_responsable": "Vulpi",
-    "producto": "Salsa chimichurri",
-    "marca": "Vulpi",
-    "categoria_alimento": "Especias y Condimentos",
-    "tipo_alerta": "Alérgeno",
-    "subtipo_peligro": "Ampliación de información sobre la alerta por presencia de gluten no declarado en salsas etique...",
-    "tipo_fraude": "No Aplica",
-    "gravedad": "Media",
-    "estado_accion": "Activa / En curso",
-    "descripcion": "Ampliación de información sobre la alerta por presencia de gluten no declarado en salsas etiquetadas \"sin gluten\" procedentes de España (Ref. ES2026/517)",
-    "lotes_afectados": "Consulte lote en ficha oficial",
-    "distribucion_geografica": "España (notificado a través del SCIRI a todas las CCAA)",
-    "cantidad_afectada": "Retirada cautelar de canales de comercialización",
-    "fuente_url": "https://www.aesan.gob.es/alertas/2026_65_rev"
-  },
-  {
     "id": "EU-RASFF-2026-8019",
     "id_original": "2026.8019",
     "fecha_notificacion": "2026-09-10",
@@ -54578,6 +54555,29 @@ window.INITIAL_ALERTS_DATA = [
     "cantidad_afectada": "Notificado a través del sistema de alerta rápida europeo (RASFF)",
     "decision_rasff": "serious",
     "fuente_url": "https://webgate.ec.europa.eu/rasff-window/screen/search"
+  },
+  {
+    "id": "ES-AESAN-ES2026_517",
+    "id_original": "ES2026/517",
+    "fecha_notificacion": "2026-08-26",
+    "mes_ano": "2026-08",
+    "fuente_origen": "ES_AESAN",
+    "pais_notificador": "España",
+    "pais_origen": "España",
+    "empresa_responsable": "Vulpi",
+    "producto": "Salsa barbacoa (BBQ)",
+    "marca": "Vulpi",
+    "categoria_alimento": "Especias y Condimentos",
+    "tipo_alerta": "Alérgeno",
+    "subtipo_peligro": "Advertencia por presencia de gluten: gluten no declarado en salsas etiquetadas \"sin gluten\" pro...",
+    "tipo_fraude": "No Aplica",
+    "gravedad": "Media",
+    "estado_accion": "Activa / En curso",
+    "descripcion": "Advertencia por presencia de gluten: gluten no declarado en salsas etiquetadas \"sin gluten\" procedentes de España. (Ref. ES2026/517 )",
+    "lotes_afectados": "Consulte lote en ficha oficial",
+    "distribucion_geografica": "España (notificado a través del SCIRI a todas las CCAA)",
+    "cantidad_afectada": "Retirada cautelar de canales de comercialización",
+    "fuente_url": "https://www.aesan.gob.es/alertas/2026_65"
   },
   {
     "id": "EU-RASFF-2026-7541",
@@ -95666,10 +95666,10 @@ window.INITIAL_ALERTS_DATA = [
   }
 ];
 window.DASHBOARD_METADATA = {
-  "ultima_actualizacion_iso": "2026-12-26T18:54:53.593091",
+  "ultima_actualizacion_iso": "2026-12-26T23:42:19.551855",
   "ultima_actualizacion_fecha": "26/12/2026",
-  "ultima_actualizacion_hora": "18:54:53",
-  "ultima_actualizacion_formateada": "Sábado, 26 de diciembre de 2026 a las 18:54:53",
+  "ultima_actualizacion_hora": "23:42:19",
+  "ultima_actualizacion_formateada": "Sábado, 26 de diciembre de 2026 a las 23:42:19",
   "dia_semana": "Sábado",
   "total_alertas": 4006,
   "alerta_mas_reciente": "2026-12-24",

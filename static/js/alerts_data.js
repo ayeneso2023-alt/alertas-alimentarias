@@ -1,5 +1,28 @@
 window.INITIAL_ALERTS_DATA = [
   {
+    "id": "ES-AESAN-ES2026_769",
+    "id_original": "ES2026/769",
+    "fecha_notificacion": "2026-12-28",
+    "mes_ano": "2026-12",
+    "fuente_origen": "ES_AESAN",
+    "pais_notificador": "España",
+    "pais_origen": "España",
+    "empresa_responsable": "Varios",
+    "producto": "VILTALFER.",
+    "marca": "Varios",
+    "categoria_alimento": "Complementos Alimenticios",
+    "tipo_alerta": "Fraude / EMA",
+    "subtipo_peligro": "Alerta por presencia de sildenafilo y tadalafilo en complemento alimenticio procedente de Colom...",
+    "tipo_fraude": "Adición No Autorizada",
+    "gravedad": "Crítica / Alta",
+    "estado_accion": "Activa / En curso",
+    "descripcion": "Alerta por presencia de sildenafilo y tadalafilo en complemento alimenticio procedente de Colombia. (Ref.ES2026/769)",
+    "lotes_afectados": "Consulte lote en ficha oficial",
+    "distribucion_geografica": "España (notificado a través del SCIRI a todas las CCAA)",
+    "cantidad_afectada": "Retirada cautelar de canales de comercialización",
+    "fuente_url": "https://www.aesan.gob.es/alertas/2026_100"
+  },
+  {
     "id": "EU-RASFF-2026-11611",
     "id_original": "2026.11611",
     "fecha_notificacion": "2026-12-24",
@@ -2309,15 +2332,15 @@ window.INITIAL_ALERTS_DATA = [
     "pais_notificador": "Países Bajos",
     "pais_origen": "Marruecos",
     "empresa_responsable": "Operadores comerciales de la red UE",
-    "producto": "Flonicamid in red pepper from Morocco",
+    "producto": "Flonicamid in red & yellow pepper from Morocco",
     "marca": "No especificada / Marca comunitaria",
     "categoria_alimento": "Frutas, Hortalizas y Verduras",
     "tipo_alerta": "Químico",
-    "subtipo_peligro": "Flonicamid in red pepper from Morocco",
+    "subtipo_peligro": "Flonicamid in red & yellow pepper from Morocco",
     "tipo_fraude": "No Aplica",
     "gravedad": "Crítica / Alta",
     "estado_accion": "Activa / En curso",
-    "descripcion": "Notificación oficial RASFF (2026.11419): Flonicamid in red pepper from Morocco",
+    "descripcion": "Notificación oficial RASFF (2026.11419): Flonicamid in red & yellow pepper from Morocco",
     "lotes_afectados": "Lote notificado en alerta europea 2026.11419",
     "distribucion_geografica": "Unión Europea (Notificado por Países Bajos; Origen: Marruecos)",
     "cantidad_afectada": "Notificado a través del sistema de alerta rápida europeo (RASFF)",
@@ -95666,13 +95689,13 @@ window.INITIAL_ALERTS_DATA = [
   }
 ];
 window.DASHBOARD_METADATA = {
-  "ultima_actualizacion_iso": "2026-12-28T06:37:57.412644",
+  "ultima_actualizacion_iso": "2026-12-28T19:03:28.562062",
   "ultima_actualizacion_fecha": "28/12/2026",
-  "ultima_actualizacion_hora": "06:37:57",
-  "ultima_actualizacion_formateada": "Lunes, 28 de diciembre de 2026 a las 06:37:57",
+  "ultima_actualizacion_hora": "19:03:28",
+  "ultima_actualizacion_formateada": "Lunes, 28 de diciembre de 2026 a las 19:03:28",
   "dia_semana": "Lunes",
-  "total_alertas": 4006,
-  "alerta_mas_reciente": "2026-12-24",
-  "id_mas_reciente": "EU-RASFF-2026-11611",
-  "producto_mas_reciente": "Paecilomyces lagunculariae in Aloe Vera Juice"
+  "total_alertas": 4007,
+  "alerta_mas_reciente": "2026-12-28",
+  "id_mas_reciente": "ES-AESAN-ES2026_769",
+  "producto_mas_reciente": "VILTALFER."
 };

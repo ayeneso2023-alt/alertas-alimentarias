@@ -96405,11 +96405,11 @@ window.INITIAL_ALERTS_DATA = [
   }
 ];
 window.DASHBOARD_METADATA = {
-  "ultima_actualizacion_iso": "2026-12-30T23:44:42.418126",
-  "ultima_actualizacion_fecha": "30/12/2026",
-  "ultima_actualizacion_hora": "23:44:42",
-  "ultima_actualizacion_formateada": "Miércoles, 30 de diciembre de 2026 a las 23:44:42",
-  "dia_semana": "Miércoles",
+  "ultima_actualizacion_iso": "2026-12-31T01:04:28.655951",
+  "ultima_actualizacion_fecha": "31/12/2026",
+  "ultima_actualizacion_hora": "01:04:28",
+  "ultima_actualizacion_formateada": "Jueves, 31 de diciembre de 2026 a las 01:04:28",
+  "dia_semana": "Jueves",
   "total_alertas": 4037,
   "alerta_mas_reciente": "2026-12-30",
   "id_mas_reciente": "ES-AESAN-ES2026_777",
